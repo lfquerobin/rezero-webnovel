@@ -1,5 +1,13 @@
 # Manual de Estilo da WCT — cópia local
 
+## Captura de 29 de novembro de 2026
+
+A publicação pública respondeu HTTP 200. A comparação textual com a captura de 24/11/2026 encontrou mudanças na ficha de Elsa e em verbetes de títulos e habilidades de outros personagens. Para o capítulo 4 do Arco 2, foram consultadas as fichas de Subaru, Emilia, Puck, Rem e Ram. As mudanças não afetam as passagens cotejadas.
+
+- [Texto pesquisável](<Manual de Estilo da WCT — 2026-11-29.txt>)
+- [HTML original](<Manual de Estilo da WCT — 2026-11-29.html>)
+- [Registro da captura](captura-2026-11-29.json)
+
 ## Captura de 24 de novembro de 2026
 
 A publicação pública respondeu HTTP 200. A comparação do texto com a captura de 21/11/2026 encontrou uma orientação acrescentada sobre uma fala de Crusch ligada à sua proteção divina, sem efeito no capítulo 1 do Arco 2. Para esse capítulo, foram consultadas as fichas de Subaru, Emilia e da garota de cabelos cacheados.

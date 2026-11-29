@@ -1,0 +1,20 @@
+{
+  "fonte": "https://docs.google.com/document/d/e/2PACX-1vTdk5zfpajh-8Gir4dale6WOFauq9xucmRA0jUDvv63TRDXMe6-e7fc6DLJOiaY6w/pub",
+  "captura_data_local": "2026-11-29",
+  "fuso": "America/Sao_Paulo",
+  "titulo_na_fonte": "Manual of Style.docx",
+  "http_status": 200,
+  "content_type": "text/html; charset=utf-8",
+  "arquivos": [
+    {
+      "arquivo": "Manual de Estilo da WCT — 2026-11-29.html",
+      "bytes": 602683,
+      "sha256": "f31d1ce24015dd6230f62b2ffc5882f0b368ca5329a3513c81717e99b970ed13"
+    },
+    {
+      "arquivo": "Manual de Estilo da WCT — 2026-11-29.txt",
+      "bytes": 104621,
+      "sha256": "c19eb48e5ca1f937bedc1bb41dc3f91ae3a3ec875ca10655337c351722d40066"
+    }
+  ]
+}

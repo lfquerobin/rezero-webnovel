@@ -147,6 +147,12 @@ Fonte: [interlúdio do Arco 1](https://ncode.syosetu.com/n2267be/24/), cotejado 
 - **Subaru diante de Emilia.** O brincalhão “mamãe” dá lugar à hesitação em “É que… bom, você lembra mesmo de mim?”. Mais tarde, ele tenta disfarçar o embaraço chamando Emilia de “meu irmão”. Ela acompanha a brincadeira com “irmão caçula”. [Original japonês](https://ncode.syosetu.com/n2267be/27/)
 - **Rem e Ram diante de Emilia.** “Escute, por favor, senhora Emilia” conserva a deferência de Rem, enquanto “Escute só, senhora Emilia” preserva a familiaridade maior de Ram. As duas deixam para o fim da acusação quem teria sido a vítima e, ao responder à repreensão, cada uma declara o arrependimento da outra. [Original japonês](https://ncode.syosetu.com/n2267be/27/)
 
+## Subaru, Emilia e Puck — Arco 2, capítulo 4
+
+- **Subaru ensinando a ginástica.** Transforma o aquecimento em espetáculo, com comandos em inglês e um título solene para Emilia. A seriedade volta quando insiste que ela aprenda a música exatamente como ele a cantarolou. [Original japonês](https://ncode.syosetu.com/n2267be/28/)
+- **Emilia alertando Subaru.** Baixa a voz para falar dos espíritos fora de controle, mas encerra a ameaça com um simples “bum”. A narração marca a mudança de efeito na própria escolha da palavra. [Original japonês](https://ncode.syosetu.com/n2267be/28/)
+- **Puck retribuindo a ajuda.** Oferece quase qualquer favor com naturalidade e conserva a calma na ameaça de reduzir Subaru a pó. “Anos de prática, talvez?” mantém a resposta curta e imprecisa à queixa de Emilia. [Original japonês](https://ncode.syosetu.com/n2267be/28/)
+
 ## Uso nas próximas revisões
 
 Consultar os exemplos junto do capítulo de origem e comparar o interlocutor, a situação e a intensidade da nova cena. Ampliar esta ficha somente com observações verificadas e referências específicas; corrigir exemplos quando uma revisão alterar a tradução adotada. As observações gerais do Manual da WCT continuam separadas em `GLOSSÁRIO.md`.

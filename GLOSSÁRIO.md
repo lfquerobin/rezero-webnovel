@@ -329,3 +329,18 @@ A comparação textual com o Manual da WCT online encontrou o mesmo conteúdo da
 - **Diferenças de sentido.** Ao agradecer, Emilia muda de assunto com そうじゃなかった e, mais adiante, confirma que cuidou de Subaru. A descrição do agasalho enumera as cores das peças. O consolo à porta desencadeia o choro, cujo fecho contrapõe 男の子的な事情 e 女々しく, aqui “feito menina por motivos de menino”. [Original japonês](https://ncode.syosetu.com/n2267be/27/) · [Fonte inglesa](https://eminenttranslations.com/reader/rezero-starting-life-in-another-world-wn/volume-2/chapter-3)
 
 Em 25/11/2026, a comparação do texto do Manual da WCT online com a captura de 24/11/2026 encontrou o mesmo conteúdo. Foram consultadas as fichas de Subaru, Emilia, Ram e Rem. [Captura do manual](Referências/WCT/README.md)
+
+## Arco 2 — Capítulo 4
+
+| Termo na fonte inglesa | Tradução adotada | Termo japonês | Observação e fonte |
+| --- | --- | --- | --- |
+| Radio Calisthenics Exercise Two | Ginástica do Rádio, série dois | ラジオ体操第二 | A segunda série da ginástica japonesa é feita a capela. Mantidos a melodia cantarolada e os comandos em inglês que Subaru usa no japonês. [Original japonês](https://ncode.syosetu.com/n2267be/28/) |
+| gal characters | *gyaru-moji* | ギャル文字 | Escrita estilizada associada às *gyaru*. Subaru a enumera ao lado do japonês e de um pouco de inglês. [Original japonês](https://ncode.syosetu.com/n2267be/28/) |
+| crystal for spirits to inhabit | pedra espiritual | 精霊石 | Nome da pedra verde. Quando a narração descreve sua função para Puck, usa “receptáculo” para 寄り代. [Original japonês](https://ncode.syosetu.com/n2267be/28/) |
+| talk to the spirits | cumprir meu compromisso | 誓約を済ませる | Emilia anuncia que vai cumprir o compromisso mencionado no capítulo anterior. A conversa com os espíritos é vista depois por Subaru. [Capítulo 3](https://ncode.syosetu.com/n2267be/27/) · [Capítulo 4](https://ncode.syosetu.com/n2267be/28/) |
+| wooden sword | *bokutō* / espada de madeira | 木刀 / 木剣 | Subaru pede a espada de treino japonesa que conhece e recebe das gêmeas uma imitação em madeira da espada de duas mãos local. 段位 indica uma graduação de *dan* no kendô, sem especificar o grau. [Original japonês](https://ncode.syosetu.com/n2267be/28/) |
+
+- **Brincadeiras de Subaru.** A resposta “um ar diferente” retoma “ar distinto” e recupera parte do jogo entre os homófonos 高貴 e 好奇. “Objeção!” e o interrogatório preservam a alusão à mecânica de pressionar e contestar dos jogos de tribunal. “Afofar” retoma a família de モフる nas duas cenas com Puck, incluindo as repetições e os elogios ao pelo. [Original japonês](https://ncode.syosetu.com/n2267be/28/)
+- **Diferenças de sentido.** A melodia da ginástica substitui a contagem introduzida em inglês. A interrupção da bravata contra Elsa devolve o grito de derrota à própria fala. No jardim, é Subaru quem observa que os espíritos entram na brincadeira. Emilia adverte que eles podem sair do controle. Subaru se prostra para pedir desculpas a Puck. [Original japonês](https://ncode.syosetu.com/n2267be/28/) · [Fonte inglesa](https://eminenttranslations.com/reader/rezero-starting-life-in-another-world-wn/volume-2/chapter-4)
+
+Em 29/11/2026, a comparação textual do Manual da WCT identificou alterações na ficha de Elsa e em verbetes de títulos e habilidades de outros personagens. Foram consultadas as fichas de Subaru, Emilia, Puck, Rem e Ram. As alterações não afetaram as falas ou os termos deste capítulo. [Captura do manual](Referências/WCT/README.md)

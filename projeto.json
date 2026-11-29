@@ -922,6 +922,40 @@
           "observacao": "Conferidos cabeçalho, nome do arquivo, data e crédito da página inglesa, separadores e marcações. A publicação tem uma seção contínua, sem notas ou ilustrações no corpo."
         }
       }
+    },
+    {
+      "id": "A02-C04",
+      "arco": 2,
+      "capitulo": 4,
+      "arquivo": "002. Arco 2 – Uma Semana Tumultuada/028. Arco 2, Capítulo 4 – “Treinamento intensivo em outro mundo”.md",
+      "fontes": {
+        "japones": "https://ncode.syosetu.com/n2267be/28/",
+        "ingles": "https://eminenttranslations.com/reader/rezero-starting-life-in-another-world-wn/volume-2/chapter-4",
+        "publicacao_ingles": "2020-10-28",
+        "credito_ingles": "Eminent (japonês para inglês)"
+      },
+      "revisoes": {
+        "fidelidade": {
+          "estado": "concluida",
+          "data": "2026-11-29",
+          "observacao": "Cotejo integral com o original japonês e os 123 parágrafos do anexo, que coincidem com o corpo da edição inglesa. Conferidos em especial a melodia da ginástica, a retomada do compromisso de Emilia, a graduação no kendô e as reações aos espíritos."
+        },
+        "naturalidade": {
+          "estado": "concluida",
+          "data": "2026-11-29",
+          "observacao": "Releitura contínua da versão salva e novo cotejo dos trechos ajustados, com atenção ao ritmo das brincadeiras de Subaru e ao diálogo com Emilia e Puck."
+        },
+        "falantes": {
+          "estado": "conferida",
+          "data": "2026-11-29",
+          "observacao": "Atribuições cotejadas no japonês pelo encadeamento das falas e da narração. Na entrega da espada, a primeira oferta retoma a fórmula de cortesia de Rem no capítulo anterior, e a segunda tem a forma direta de Ram."
+        },
+        "formato": {
+          "estado": "conferida",
+          "data": "2026-11-29",
+          "observacao": "Conferidos nome do arquivo, cabeçalho, data e crédito da Eminent, diálogos, ênfases e separadores de abertura e fechamento. O corpo da edição inglesa é contínuo, sem notas ou ilustrações."
+        }
+      }
     }
   ],
   "ocorrencias_anonimas": [
