@@ -153,6 +153,12 @@ Fonte: [interlúdio do Arco 1](https://ncode.syosetu.com/n2267be/24/), cotejado 
 - **Emilia alertando Subaru.** Baixa a voz para falar dos espíritos fora de controle, mas encerra a ameaça com um simples “bum”. A narração marca a mudança de efeito na própria escolha da palavra. [Original japonês](https://ncode.syosetu.com/n2267be/28/)
 - **Puck retribuindo a ajuda.** Oferece quase qualquer favor com naturalidade e conserva a calma na ameaça de reduzir Subaru a pó. “Anos de prática, talvez?” mantém a resposta curta e imprecisa à queixa de Emilia. [Original japonês](https://ncode.syosetu.com/n2267be/28/)
 
+## Subaru, Emilia, Puck e as gêmeas — Arco 2, capítulo 5
+
+- **Subaru e Puck no jardim.** O papo de dupla de comédia vira brincadeira amorosa antes de Puck dar um parecer sobre Subaru. “Agora fala bem de mim, meu caro amigo” mantém o tratamento entre iguais que pega Puck de surpresa. Puck alterna esse humor com a familiaridade de “Lia” e “minha filha”. [Original japonês](https://ncode.syosetu.com/n2267be/29/)
+- **Emilia diante de Subaru.** O alongamento de “beeem” acompanha o olhar de soslaio para os dois. Ao pedir desculpas por ter duvidado dele, Emilia hesita e reconhece o desconforto que causou. [Original japonês](https://ncode.syosetu.com/n2267be/29/)
+- **Rem e Ram a serviço.** As duas anunciam a chegada de Roswaal em uníssono. Na hora de responder a Subaru, Rem chama o gesto de “dever” (務め). Ram ecoa a frase com “trabalho” (仕事), apesar de só Rem ter enxugado o suor dele. [Original japonês](https://ncode.syosetu.com/n2267be/29/)
+
 ## Uso nas próximas revisões
 
 Consultar os exemplos junto do capítulo de origem e comparar o interlocutor, a situação e a intensidade da nova cena. Ampliar esta ficha somente com observações verificadas e referências específicas; corrigir exemplos quando uma revisão alterar a tradução adotada. As observações gerais do Manual da WCT continuam separadas em `GLOSSÁRIO.md`.

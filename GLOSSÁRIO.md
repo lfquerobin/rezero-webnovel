@@ -344,3 +344,18 @@ Em 25/11/2026, a comparação do texto do Manual da WCT online com a captura de 
 - **Diferenças de sentido.** A melodia da ginástica substitui a contagem introduzida em inglês. A interrupção da bravata contra Elsa devolve o grito de derrota à própria fala. No jardim, é Subaru quem observa que os espíritos entram na brincadeira. Emilia adverte que eles podem sair do controle. Subaru se prostra para pedir desculpas a Puck. [Original japonês](https://ncode.syosetu.com/n2267be/28/) · [Fonte inglesa](https://eminenttranslations.com/reader/rezero-starting-life-in-another-world-wn/volume-2/chapter-4)
 
 Em 29/11/2026, a comparação textual do Manual da WCT identificou alterações na ficha de Elsa e em verbetes de títulos e habilidades de outros personagens. Foram consultadas as fichas de Subaru, Emilia, Puck, Rem e Ram. As alterações não afetaram as falas ou os termos deste capítulo. [Captura do manual](Referências/WCT/README.md)
+
+## Arco 2 — Capítulo 5
+
+| Inglês | Português | Japonês | Contexto e fonte |
+| --- | --- | --- | --- |
+| Gate | portal | ゲート | Puck observa que o portal de Subaru abre pouco. A forma retoma os capítulos 6 e 8 do Arco 1. O interlúdio desse arco registra a variante “portão” para o mesmo termo ao tratar de Felt. [Arco 1, capítulo 6](https://ncode.syosetu.com/n2267be/7/) · [Arco 2, capítulo 5](https://ncode.syosetu.com/n2267be/29/) |
+| ceremonial contract / forging of a covenant | ritual do contrato / cumprimento de um compromisso | 契約の儀式 / 誓約の履行 | Puck distingue o contrato com o espírito do cumprimento de uma obrigação. 誓約 retoma o compromisso mencionado por Emilia nos capítulos 3 e 4. [Original japonês](https://ncode.syosetu.com/n2267be/29/) |
+| minor spirit | espírito menor | 微精霊 | Puck explica que o contato por meio da mana do próprio usuário costuma bastar para obter sua colaboração. [Original japonês](https://ncode.syosetu.com/n2267be/29/) |
+| shared consciousness | compartilhamento de consciência | 意識共有 | Puck transmite a Emilia o que sentiu ao sondar Subaru. O próprio Puck apresenta o termo como aproximação. [Original japonês](https://ncode.syosetu.com/n2267be/29/) |
+| Lia | Lia | リア | Apelido afetuoso que Puck usa para Emilia. Subaru elogia o apelido, e Puck brinca que prefere “Emilia-tan”. [Original japonês](https://ncode.syosetu.com/n2267be/29/) |
+
+- **Diferenças de sentido.** O relato sobre juros e garantias compara condições de credores diferentes. Subaru tem suas próprias lembranças e carece de registro civil. A pancada remete à barraca de frutas (八百屋), ponto de partida no Arco 1. As gêmeas falam em uníssono nas duas intervenções. O último comentário é de Emilia; a resposta de Subaru no fim do inglês está ausente no original. [Original japonês](https://ncode.syosetu.com/n2267be/29/) · [Fonte inglesa](https://eminenttranslations.com/reader/rezero-starting-life-in-another-world-wn/volume-2/chapter-5)
+- **Desejos mundanos.** 煩悩 e o número 108 preservam a alusão budista da bravata de Subaru. O original distingue os desejos dos arrependimentos e termina com uma repetição enfática. [Original japonês](https://ncode.syosetu.com/n2267be/29/)
+
+Em 29/11/2026, o texto normalizado do Manual da WCT online coincidiu com a captura local mais recente. Foram consultados os verbetes de ゲート e 微精霊 e as fichas de Subaru, Emilia, Puck, Ram e Rem. [Captura do manual](Referências/WCT/README.md)

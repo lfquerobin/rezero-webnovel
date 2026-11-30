@@ -956,6 +956,40 @@
           "observacao": "Conferidos nome do arquivo, cabeçalho, data e crédito da Eminent, diálogos, ênfases e separadores de abertura e fechamento. O corpo da edição inglesa é contínuo, sem notas ou ilustrações."
         }
       }
+    },
+    {
+      "id": "A02-C05",
+      "arco": 2,
+      "capitulo": 5,
+      "arquivo": "002. Arco 2 – Uma Semana Tumultuada/029. Arco 2, Capítulo 5 – “Quando percebe o que sente”.md",
+      "fontes": {
+        "japones": "https://ncode.syosetu.com/n2267be/29/",
+        "ingles": "https://eminenttranslations.com/reader/rezero-starting-life-in-another-world-wn/volume-2/chapter-5",
+        "publicacao_ingles": "2020-10-31",
+        "credito_ingles": "Eminent (japonês para inglês)"
+      },
+      "revisoes": {
+        "fidelidade": {
+          "estado": "concluida",
+          "data": "2026-11-29",
+          "observacao": "Cotejo integral das duas partes com o original japonês e com o anexo, cujo conteúdo coincide com o leitor da Eminent. Conferidos o cumprimento do compromisso, o funcionamento do portal, a percepção dos sentimentos, a barraca de frutas e a atribuição da fala final a Emilia."
+        },
+        "naturalidade": {
+          "estado": "concluida",
+          "data": "2026-11-29",
+          "observacao": "Releitura contínua em português, seguida de cotejo dos trechos ajustados. Conferidos o ritmo das brincadeiras, a transição para a introspecção de Subaru e a mudança de registro das gêmeas."
+        },
+        "falantes": {
+          "estado": "conferida",
+          "data": "2026-11-29",
+          "observacao": "Atribuições cotejadas pela narração e pelo encadeamento japonês, inclusive o comentário de Puck depois da queda, as duas falas em uníssono das gêmeas e a resposta final a quatro vozes."
+        },
+        "formato": {
+          "estado": "conferida",
+          "data": "2026-11-29",
+          "observacao": "Conferidos cabeçalho, título, data e crédito no índice da Eminent, numeração das partes, marcações de diálogo e separadores. O capítulo não contém notas ou ilustrações."
+        }
+      }
     }
   ],
   "ocorrencias_anonimas": [
