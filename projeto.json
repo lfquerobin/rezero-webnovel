@@ -990,6 +990,40 @@
           "observacao": "Conferidos cabeçalho, título, data e crédito no índice da Eminent, numeração das partes, marcações de diálogo e separadores. O capítulo não contém notas ou ilustrações."
         }
       }
+    },
+    {
+      "id": "A02-C06",
+      "arco": 2,
+      "capitulo": 6,
+      "arquivo": "002. Arco 2 – Uma Semana Tumultuada/030. Arco 2, Capítulo 6 – “O retorno do senhor”.md",
+      "fontes": {
+        "japones": "https://ncode.syosetu.com/n2267be/30/",
+        "ingles": "https://eminenttranslations.com/reader/rezero-starting-life-in-another-world-wn/volume-2/chapter-6",
+        "publicacao_ingles": "2020-12-06",
+        "credito_ingles": "Eminent (japonês para inglês)"
+      },
+      "revisoes": {
+        "fidelidade": {
+          "estado": "concluida",
+          "data": "2026-11-29",
+          "observacao": "Cotejo integral com o japonês e com o anexo, cujo texto corresponde ao leitor da Eminent. O japonês confirma a altura aproximada, o nome do mês, o contraste entre os olhares e a ausência de duplicação no desfecho."
+        },
+        "naturalidade": {
+          "estado": "concluida",
+          "data": "2026-11-29",
+          "observacao": "Releitura contínua em português, seguida de conferência dos ajustes. Revistos o ritmo da chegada, a fala arrastada de Roswaal e a mudança de tom na conversa final."
+        },
+        "falantes": {
+          "estado": "conferida",
+          "data": "2026-11-29",
+          "observacao": "Atribuições conferidas pelo contexto e pelo japonês. O comentário sobre a coletânea de poemas é de Subaru; a pergunta sobre a irritação cabe a Emilia, presente na conversa. A sequência Rem e Ram infere-se pelo contraste entre os registros das duas e pelo paralelo com a cena anterior."
+        },
+        "formato": {
+          "estado": "conferida",
+          "data": "2026-11-29",
+          "observacao": "Conferidos cabeçalho, data e crédito nos metadados do leitor da Eminent, marcações e limites do capítulo. O capítulo não contém notas ou ilustrações."
+        }
+      }
     }
   ],
   "ocorrencias_anonimas": [

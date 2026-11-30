@@ -1,5 +1,13 @@
 # Manual de Estilo da WCT — cópia local
 
+## Segunda captura de 29 de novembro de 2026
+
+A publicação pública respondeu HTTP 200. Na comparação do texto normalizado com a primeira captura do dia, a única diferença foi a correção de “Luccereca” para “Lucciereca”. A mudança não afeta o capítulo 6 do Arco 2. Para o capítulo, foi consultada a ficha de fala de Roswaal.
+
+- [Texto pesquisável](<Manual de Estilo da WCT — 2026-11-29-2.txt>)
+- [HTML original](<Manual de Estilo da WCT — 2026-11-29-2.html>)
+- [Registro da captura](captura-2026-11-29-2.json)
+
 ## Captura de 29 de novembro de 2026
 
 A publicação pública respondeu HTTP 200. A comparação textual com a captura de 24/11/2026 encontrou mudanças na ficha de Elsa e em verbetes de títulos e habilidades de outros personagens. Para o capítulo 4 do Arco 2, foram consultadas as fichas de Subaru, Emilia, Puck, Rem e Ram. As mudanças não afetam as passagens cotejadas.

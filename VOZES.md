@@ -159,6 +159,11 @@ Fonte: [interlúdio do Arco 1](https://ncode.syosetu.com/n2267be/24/), cotejado 
 - **Emilia diante de Subaru.** O alongamento de “beeem” acompanha o olhar de soslaio para os dois. Ao pedir desculpas por ter duvidado dele, Emilia hesita e reconhece o desconforto que causou. [Original japonês](https://ncode.syosetu.com/n2267be/29/)
 - **Rem e Ram a serviço.** As duas anunciam a chegada de Roswaal em uníssono. Na hora de responder a Subaru, Rem chama o gesto de “dever” (務め). Ram ecoa a frase com “trabalho” (仕事), apesar de só Rem ter enxugado o suor dele. [Original japonês](https://ncode.syosetu.com/n2267be/29/)
 
+## Roswaal, Rem e Ram — Arco 2, capítulo 6
+
+- **Roswaal recebendo Subaru.** Os alongamentos variam entre interjeições, palavras e finais de frase. No diário, ele fala de si na terceira pessoa e se comemora com diminutivos. Ao pedir a avaliação de Emilia em particular, conserva o alongamento, mas o tom muda. [Original japonês](https://ncode.syosetu.com/n2267be/30/)
+- **As gêmeas conduzindo Subaru.** As duas respondem juntas ao senhor Roswaal e retomam o mesmo convite ao hóspede. A primeira usa a forma humilde ご案内いたします, coerente com a deferência habitual de Rem. A segunda usa a construção mais familiar ご案内してあげる, coerente com a fala de Ram. [Capítulo 6](https://ncode.syosetu.com/n2267be/30/) e [capítulo 5](https://ncode.syosetu.com/n2267be/29/)
+
 ## Uso nas próximas revisões
 
 Consultar os exemplos junto do capítulo de origem e comparar o interlocutor, a situação e a intensidade da nova cena. Ampliar esta ficha somente com observações verificadas e referências específicas; corrigir exemplos quando uma revisão alterar a tradução adotada. As observações gerais do Manual da WCT continuam separadas em `GLOSSÁRIO.md`.
