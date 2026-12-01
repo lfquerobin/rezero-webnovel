@@ -306,7 +306,7 @@ A comparação do texto do Manual da WCT com a captura de 21/11/2026 não encont
 | --- | --- | --- | --- |
 | Forbidden Library | biblioteca proibida | 禁書庫 | Nome usado no título. No corpo, 書庫 designa a biblioteca. [Original japonês](https://ncode.syosetu.com/n2267be/26/) |
 | Betty | Betty | ベティー | Forma como a garota se refere a si mesma. Subaru só pode supor que seja um apelido. [Original japonês](https://ncode.syosetu.com/n2267be/26/) |
-| Bubby | maninho | にーちゃ | Forma infantil de chamar o irmão mais velho, usada por Betty. A fala alude a um encontro anterior sem nomear a pessoa. [Original japonês](https://ncode.syosetu.com/n2267be/26/) |
+| Bubby | maninho | にーちゃ | Forma infantil de chamar o irmão mais velho, usada por Betty. No capítulo 2, a fala alude a um encontro anterior sem nomear a pessoa. No capítulo 7, Puck responde ao chamado. [Capítulo 2](https://ncode.syosetu.com/n2267be/26/) · [Capítulo 7](https://ncode.syosetu.com/n2267be/31/) |
 | Sister | irmã | 姉様 | Rem se dirige à irmã mais velha com deferência, mantida pelo registro das frases. Na fala de Subaru, o plural irônico 姉様方 virou “senhoritas”. [Original japonês](https://ncode.syosetu.com/n2267be/26/) |
 | Seven Brightsun / Seven Solartime | sete horas do dia solar | 陽日七時 | A mesma expressão nas falas das gêmeas e no raciocínio de Subaru. O sistema de horas ainda é desconhecido para ele. [Original japonês](https://ncode.syosetu.com/n2267be/26/) |
 | Koetsu | Kotetsu | 虎鉄 | Grafia do nome de espada invocado por Subaru na piada sobre estar sedento de sangue. [Original japonês](https://ncode.syosetu.com/n2267be/26/) |
@@ -359,3 +359,17 @@ Em 29/11/2026, a comparação textual do Manual da WCT identificou alterações 
 - **Desejos mundanos.** 煩悩 e o número 108 preservam a alusão budista da bravata de Subaru. O original distingue os desejos dos arrependimentos e termina com uma repetição enfática. [Original japonês](https://ncode.syosetu.com/n2267be/29/)
 
 Em 29/11/2026, o texto normalizado do Manual da WCT online coincidiu com a captura local mais recente. Foram consultados os verbetes de ゲート e 微精霊 e as fichas de Subaru, Emilia, Puck, Ram e Rem. [Captura do manual](Referências/WCT/README.md)
+
+## Arco 2 — Capítulo 7
+
+| Inglês | Português | Japonês | Contexto e fonte |
+| --- | --- | --- | --- |
+| Head Court Magician | mago-chefe da corte | 筆頭宮廷魔術師 | Título pelo qual Emilia apresenta Roswaal. A reação de Subaru repete a parte central do título como se ainda estivesse decifrando o que ouviu. [Original japonês](https://ncode.syosetu.com/n2267be/31/) |
+| indirect sit-down | sentada indireta | 間接シットダウン | Invenção de Subaru por analogia com o “beijo indireto” na cena da taça. A expressão volta na desculpa que ele dá a Emilia. [Original japonês](https://ncode.syosetu.com/n2267be/31/) |
+| green beppers | pimentães | ピーマル | Adaptação deliberada para manter a leve estranheza do nome do legume. [Original japonês](https://ncode.syosetu.com/n2267be/31/) |
+| Rosy / Remrin / Ramchi | Rozinho / Remrin / Ramchi | ロズっち / レムりん / ラムちー | Apelidos improvisados por Subaru. Roswaal pede confirmação ao ouvir o seu. [Original japonês](https://ncode.syosetu.com/n2267be/31/) |
+
+- **Diferenças de sentido.** Betty força a abertura do portal e bebe a mana que escapa. Subaru marca o ritmo com os talheres, e Roswaal aparece com uma roupa menos cerimoniosa. A comparação entre o título e as piruetas de Roswaal está no japonês. Emilia critica o preconceito de quem julga as gêmeas pela raça. Na sobremesa, “appa” retoma a escolha editorial do Arco 1 para リンガ, embora a Eminent use “ringa” neste capítulo. [Original japonês](https://ncode.syosetu.com/n2267be/31/) · [Fonte inglesa](https://eminenttranslations.com/reader/rezero-starting-life-in-another-world-wn/volume-2/chapter-7)
+- **Versão do original.** A nota ao fim da página japonesa registra que o autor alterou falas de Beatrice em 9 de julho de 2014 para evitar uma contradição posterior. O cotejo segue a versão atualmente publicada. [Original japonês](https://ncode.syosetu.com/n2267be/31/)
+
+Em 30/11/2026, o texto normalizado do Manual da WCT online coincidiu com o da segunda captura de 29/11/2026. [Captura do manual](Referências/WCT/README.md)

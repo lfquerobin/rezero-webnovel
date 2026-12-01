@@ -1024,6 +1024,40 @@
           "observacao": "Conferidos cabeçalho, data e crédito nos metadados do leitor da Eminent, marcações e limites do capítulo. O capítulo não contém notas ou ilustrações."
         }
       }
+    },
+    {
+      "id": "A02-C07",
+      "arco": 2,
+      "capitulo": 7,
+      "arquivo": "002. Arco 2 – Uma Semana Tumultuada/031. Arco 2, Capítulo 7 – “Um convívio harmonioso na mansão Roswaal”.md",
+      "fontes": {
+        "japones": "https://ncode.syosetu.com/n2267be/31/",
+        "ingles": "https://eminenttranslations.com/reader/rezero-starting-life-in-another-world-wn/volume-2/chapter-7",
+        "publicacao_ingles": "2021-03-16",
+        "credito_ingles": "Eminent (japonês para inglês)"
+      },
+      "revisoes": {
+        "fidelidade": {
+          "estado": "concluida",
+          "data": "2026-11-30",
+          "observacao": "Cotejo integral com a versão japonesa publicada e com o anexo, cujo corpo coincide com o leitor da Eminent. Restituídos o gesto com os talheres, as piruetas de Roswaal, o sentido da fala de Emilia sobre raça e outros pontos registrados no glossário."
+        },
+        "naturalidade": {
+          "estado": "concluida",
+          "data": "2026-11-30",
+          "observacao": "Releitura contínua em português e nova conferência dos ajustes. Ajustados o ritmo das provocações, a reação de Emilia à mudança de lugar e a transição entre o fim da conversa e a sobremesa."
+        },
+        "falantes": {
+          "estado": "conferida",
+          "data": "2026-11-30",
+          "observacao": "Atribuições conferidas com a narração e o japonês. O rótulo Betty acompanha o nome conhecido por Subaru até Roswaal usar Beatrice. Rem anuncia o serviço da refeição e Ram, o da louça e do chá, conforme o registro e a tarefa de cada uma."
+        },
+        "formato": {
+          "estado": "conferida",
+          "data": "2026-11-30",
+          "observacao": "Data e crédito conferidos nos metadados do leitor. Preservados os destaques do corpo, as falas incorporadas e os separadores do projeto. A edição inglesa não contém notas ou ilustrações. A nota editorial da página japonesa foi registrada no glossário."
+        }
+      }
     }
   ],
   "ocorrencias_anonimas": [

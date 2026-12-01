@@ -164,6 +164,15 @@ Fonte: [interlúdio do Arco 1](https://ncode.syosetu.com/n2267be/24/), cotejado 
 - **Roswaal recebendo Subaru.** Os alongamentos variam entre interjeições, palavras e finais de frase. No diário, ele fala de si na terceira pessoa e se comemora com diminutivos. Ao pedir a avaliação de Emilia em particular, conserva o alongamento, mas o tom muda. [Original japonês](https://ncode.syosetu.com/n2267be/30/)
 - **As gêmeas conduzindo Subaru.** As duas respondem juntas ao senhor Roswaal e retomam o mesmo convite ao hóspede. A primeira usa a forma humilde ご案内いたします, coerente com a deferência habitual de Rem. A segunda usa a construção mais familiar ご案内してあげる, coerente com a fala de Ram. [Capítulo 6](https://ncode.syosetu.com/n2267be/30/) e [capítulo 5](https://ncode.syosetu.com/n2267be/29/)
 
+## Betty, Puck, Emilia e as gêmeas — Arco 2, capítulo 7
+
+- **Betty à mesa.** Refere-se a si mesma na terceira pessoa e alterna perguntas mordazes com afirmações categóricas. Ao ver Puck, solta um “Maninho!” e pergunta se ele vai sair, dando a entender que quer passar o dia com ele. O nome Beatrice entra nos rótulos depois que Roswaal o pronuncia.
+- **Puck com Betty.** O cumprimento “Oi, Betty. Faz dois dias, né?” é casual. Pergunta se ela tem se comportado como uma mocinha e logo aceita passar o dia com ela.
+- **Emilia à mesa.** Reage sem rodeios às desculpas de Subaru, mas defende a competência das gêmeas com firmeza quando fala de como outras pessoas as julgam.
+- **Rem e Ram em serviço.** Rem usa “Permita-me” ao anunciar que vai servir a refeição. Ram emprega o mesmo tratamento ao hóspede, mas passa diretamente ao que fará. Mais tarde, as duas retomam a fórmula em espelho “Irmã, irmã” e “Rem, Rem” para teatralizar a indignação.
+
+Fonte: [WN, Arco 2, capítulo 7](https://ncode.syosetu.com/n2267be/31/), cotejada em 30 de novembro de 2026.
+
 ## Uso nas próximas revisões
 
 Consultar os exemplos junto do capítulo de origem e comparar o interlocutor, a situação e a intensidade da nova cena. Ampliar esta ficha somente com observações verificadas e referências específicas; corrigir exemplos quando uma revisão alterar a tradução adotada. As observações gerais do Manual da WCT continuam separadas em `GLOSSÁRIO.md`.
